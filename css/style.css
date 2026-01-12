@@ -1,0 +1,30 @@
+/* css/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+:root {
+    --peach-light: #FFDAB9;
+    --peach-main: #FFB380;
+    --peach-dark: #FF9966;
+    --bg-soft: #FFF5EE;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--bg-soft);
+}
+
+.bg-peach-main { background-color: var(--peach-main); }
+.text-peach-dark { color: var(--peach-dark); }
+.border-peach { border-color: var(--peach-main); }
+
+/* Custom Scrollbar untuk gaya doodle */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-soft);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--peach-main);
+    border-radius: 10px;
+}
