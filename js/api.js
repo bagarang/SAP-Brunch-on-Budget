@@ -1,7 +1,7 @@
 /**
  * js/api.js - Bridge dengan Smart Caching
  */
-const API_URL = 'https://script.google.com/macros/s/AKfycbwubUaz3IfWJktnAY0NI4FoKkbT_FoLXOnaasyPTTEWa4bgLprDJqYOEr--lt1OrHd-/exec'; 
+const API_URL = 'https://script.google.com/macros/s/AKfycbzYuiEZPOqCpU8JdjkN6f3mx7xy_6znzPYBIqit1B1gpso97XxaoZXWJDGurWQJy98_/exec'; 
 
 let dataCache = null;
 let lastFetch = 0;
@@ -31,4 +31,5 @@ const API = {
         dataCache = null; // Reset cache karena data berubah
         return await res.json();
     }
+
 };
